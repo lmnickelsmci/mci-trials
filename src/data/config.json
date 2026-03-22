@@ -1,0 +1,113 @@
+{
+    "_comment":  "Pipeline Explorer configuration. Edit this file to add new stages, types, mechanisms, or sources without touching component code.",
+    "stageOrder":  [
+                       "Discovery",
+                       "Preclinical",
+                       "Phase I",
+                       "Phase I/IIa",
+                       "Phase II",
+                       "Phase IIb",
+                       "Phase III",
+                       "Pre-Commercial",
+                       "Commercial",
+                       "Unspecified"
+                   ],
+    "timelineGroups":  [
+                           {
+                               "key":  "Discovery",
+                               "label":  "Discovery",
+                               "stages":  [
+                                              "Discovery"
+                                          ]
+                           },
+                           {
+                               "key":  "Preclinical",
+                               "label":  "Preclinical",
+                               "stages":  [
+                                              "Preclinical"
+                                          ]
+                           },
+                           {
+                               "key":  "Phase I",
+                               "label":  "Phase I",
+                               "stages":  [
+                                              "Phase I",
+                                              "Phase I/IIa"
+                                          ]
+                           },
+                           {
+                               "key":  "Phase II+",
+                               "label":  "Phase II+",
+                               "stages":  [
+                                              "Phase II",
+                                              "Phase IIb",
+                                              "Phase III"
+                                          ]
+                           },
+                           {
+                               "key":  "Late",
+                               "label":  "Pre-Commercial / Commercial",
+                               "stages":  [
+                                              "Pre-Commercial",
+                                              "Commercial"
+                                          ]
+                           }
+                       ],
+    "bucketRules":  [
+                        {
+                            "bucket":  "Clinical / Market",
+                            "stages":  [
+                                           "Phase I",
+                                           "Phase I/IIa",
+                                           "Phase II",
+                                           "Phase IIb",
+                                           "Phase III",
+                                           "Pre-Commercial",
+                                           "Commercial"
+                                       ]
+                        },
+                        {
+                            "bucket":  "Translational",
+                            "stages":  [
+                                           "Preclinical"
+                                       ]
+                        }
+                    ],
+    "defaultBucket":  "Early Research",
+    "_typeStyles_comment":  "Add a new key here when a new program type appears. Value is a Tailwind CSS class string.",
+    "typeStyles":  {
+                       "Product":  "bg-emerald-50 text-emerald-700 border-emerald-200",
+                       "Lead Compound":  "bg-amber-50 text-amber-700 border-amber-200",
+                       "Target":  "bg-cyan-50 text-cyan-700 border-cyan-200",
+                       "Program":  "bg-slate-100 text-slate-700 border-slate-200"
+                   },
+    "defaultTypeStyle":  "bg-slate-100 text-slate-700 border-slate-200",
+    "_sourceStyles_comment":  "Add a new key here when a new funding source appears.",
+    "sourceStyles":  {
+                         "MCI-funded":  "bg-blue-50 text-blue-700 border-blue-200",
+                         "Commercial":  "bg-fuchsia-50 text-fuchsia-700 border-fuchsia-200",
+                         "Other":  "bg-slate-100 text-slate-700 border-slate-200"
+                     },
+    "defaultSourceStyle":  "bg-slate-100 text-slate-700 border-slate-200",
+    "bucketStyles":  {
+                         "Early Research":  "bg-slate-50 text-slate-700 border-slate-200",
+                         "Translational":  "bg-violet-50 text-violet-700 border-violet-200",
+                         "Clinical / Market":  "bg-rose-50 text-rose-700 border-rose-200"
+                     },
+    "defaultBucketStyle":  "bg-slate-50 text-slate-700 border-slate-200",
+    "mechanismAliases":  {
+                             "Sperm Production Suppression":  "Spermatogenesis Suppression",
+                             "Late Spermatogenesis":  "Sperm Maturation / Spermiogenesis",
+                             "Sperm Maturation":  "Sperm Maturation / Spermiogenesis",
+                             "Spermiogenesis":  "Sperm Maturation / Spermiogenesis"
+                         },
+    "mechanismOrder":  [
+                           "Sperm Function in Female",
+                           "Spermatogenesis Suppression",
+                           "Sperm Maturation / Spermiogenesis",
+                           "Hormonal",
+                           "Physical Barrier",
+                           "Diagnostics"
+                       ],
+    "_mechanism_comment":  "Normalize legacy/raw mechanism labels to canonical taxonomy used across filters and maps."
+}

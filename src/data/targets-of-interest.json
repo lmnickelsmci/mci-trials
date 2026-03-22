@@ -1,0 +1,156 @@
+{
+  "_comment": "Opportunity Targets — genetically validated targets with no chemical probe and no active program. All 4 gate criteria must be met: (1) mammalian KO → male infertility, (2) reproductively restricted expression, (3) no probe / no active program, (4) direct crystal structure OR confirmed human LoF mutations. validation_basis: 'structure' | 'human_lof' | 'both' | 'pending'",
+
+  "confirmed": [
+    {
+      "id": "OT-001",
+      "name": "MEIG1/PACRG",
+      "mechanism": "Late Spermatogenesis",
+      "validation_basis": "structure",
+      "biology": "MEIG1 and PACRG interact at the manchette to drive flagellogenesis. Knockout of either gene causes male infertility in mice due to spermiogenesis failure and absent or malformed flagella.",
+      "gate4": "Structural — PPI interface characterized; 2024 bioRxiv preprint (Hasse et al.) performed in silico screening against the complex, providing the first candidate hit matter.",
+      "gap": "No validated chemical matter. Structural data now exists to run a real fragment-based or DEL campaign against the PPI, but no group has done so.",
+      "refs": [
+        { "label": "Hasse et al. bioRxiv 2024", "url": "https://www.biorxiv.org/content/10.1101/2024.12.16.628759" },
+        { "label": "Li et al. Development 2015", "url": "https://pubmed.ncbi.nlm.nih.gov/25715396/" }
+      ]
+    },
+    {
+      "id": "OT-002",
+      "name": "IZUMO1–JUNO",
+      "mechanism": "Sperm Function / Fertilization",
+      "validation_basis": "both",
+      "biology": "IZUMO1 is a sperm-specific immunoglobulin superfamily protein essential for sperm-egg membrane fusion. It binds its egg receptor JUNO at the moment of fertilization. Human IZUMO1 mutations confirmed in infertile men. KO: 100% male infertile — sperm bind and penetrate the zona but cannot fuse with the egg.",
+      "gate4": "Both — crystal structure of the IZUMO1–JUNO complex has been solved; confirmed human loss-of-function mutations identified in infertile patients.",
+      "gap": "Critical delivery constraint: IZUMO1 is only exposed on the sperm surface after the acrosome reaction occurs in the female tract, making it a difficult small-molecule target from the male side. An alternative approach targeting JUNO (the egg receptor) from the female side may be more tractable. In silico docking candidates exist (Stepanenko et al. 2022) but none rigorously validated.",
+      "refs": [
+        { "label": "Bianchi et al. Nature 2014", "url": "https://www.nature.com/articles/nature13203" },
+        { "label": "Stepanenko et al. Front Cell Dev Biol 2022", "url": "https://pubmed.ncbi.nlm.nih.gov/35478965/" }
+      ]
+    },
+    {
+      "id": "OT-003",
+      "name": "GAPDHS",
+      "mechanism": "Sperm Function / Motility",
+      "validation_basis": "both",
+      "biology": "Sperm-specific glycolytic enzyme anchored to the fibrous sheath of the flagellum. Required for localized ATP production driving motility. KO mice are 100% male infertile with immotile sperm and ~10% of WT ATP levels — closely paralleling sAC-null mice. Linked to human asthenospermia.",
+      "gate4": "Both — crystal structure solved (Danshina et al. 2016); human asthenospermia association data published. 56% sequence similarity to somatic GAPDH creates a selectivity window amenable to structure-based design.",
+      "gap": "An inhibitor campaign was active around 2014–2016 but stalled before producing a validated probe. Crystal structure is available and selectivity window exists — this is a strong revival opportunity for modern fragment-to-lead or FBDD approaches. No active program currently exists.",
+      "refs": [
+        { "label": "Danshina et al. Mol Hum Reprod 2016", "url": "https://pubmed.ncbi.nlm.nih.gov/26921398/" },
+        { "label": "Miki et al. PNAS 2004", "url": "https://www.pnas.org/content/101/47/16501" }
+      ]
+    },
+    {
+      "id": "OT-004",
+      "name": "PPP3CC/PPP3R2",
+      "mechanism": "Sperm Function / Motility",
+      "validation_basis": "structure",
+      "biology": "Testis-specific calcineurin complex (PPP3CC catalytic + PPP3R2 regulatory subunit). KO mice are 100% male infertile — 97% of sperm have rigid, inflexible midpieces preventing forward movement. Human pharmacological evidence: cyclosporine (calcineurin inhibitor) measurably impairs sperm motility in men. Brief small-molecule treatment caused fully reversible infertility in mice within days.",
+      "gate4": "Structural — calcineurin family is extensively characterized crystallographically; the testis-specific isoform has exploitable surface differences from somatic calcineurin (PPP3CA/B).",
+      "gap": "Existing calcineurin inhibitors (FK506, cyclosporin A) are potent immunosuppressants with serious systemic toxicity. No isoform-selective probe for PPP3CC exists. The medicinal chemistry opportunity is wide open — this is one of the strongest targets in this list.",
+      "refs": [
+        { "label": "Miyata et al. Science 2015", "url": "https://pubmed.ncbi.nlm.nih.gov/26429887/" },
+        { "label": "Miyata et al. PNAS 2021", "url": "https://pubmed.ncbi.nlm.nih.gov/34446558/" }
+      ]
+    },
+    {
+      "id": "OT-005",
+      "name": "PPP1CC2",
+      "mechanism": "Late Spermatogenesis",
+      "validation_basis": "structure",
+      "biology": "Sperm-specific splice isoform of protein phosphatase 1 catalytic subunit gamma. Interacts with AKAP4 and other testis-specific regulatory proteins. Disruption causes spermatogenesis failure and male infertility in mice.",
+      "gate4": "Structural — PP1 catalytic subunit has extensive crystallographic coverage, enabling structure-based design against the isoform-specific surface.",
+      "gap": "The conserved PP1 catalytic site is shared with somatic isoforms — selectivity requires targeting PPI interfaces with testis-specific regulatory partners (e.g., AKAP4). No PPI-focused probes exist. Note: the STOPSPERM bioportide program (Program ID 21) may target this same protein — staff should assess whether overlap disqualifies this entry from the opportunity list.",
+      "refs": [
+        { "label": "Silva et al. Biochim Biophys Acta 2017", "url": "https://pubmed.ncbi.nlm.nih.gov/27894612/" },
+        { "label": "MacLeod et al. Reproduction 2013", "url": "https://pubmed.ncbi.nlm.nih.gov/23109704/" }
+      ]
+    },
+    {
+      "id": "OT-006",
+      "name": "ARRDC5",
+      "mechanism": "Late Spermatogenesis",
+      "validation_basis": "human_lof",
+      "biology": "Expressed exclusively in testicular tissue across mice, pigs, cattle, and humans — one of the most reproductively restricted genes identified to date. KO causes severe oligoasthenoteratospermia: 98% abnormal sperm morphology, reduced count and motility.",
+      "gate4": "Human and multi-species genetics — conserved testis-specific expression and infertility phenotype confirmed across multiple mammalian species (Giassetti et al. Nat Commun 2023).",
+      "gap": "Provisional patent filed by the Oatley lab (WSU) but no disclosed chemical matter. Arrestin-fold scaffold is an emerging target class with growing tractability. No drug discovery campaign has launched.",
+      "refs": [
+        { "label": "Giassetti et al. Nat Commun 2023", "url": "https://www.nature.com/articles/s41467-023-37735-y" }
+      ]
+    },
+    {
+      "id": "OT-007",
+      "name": "MEIOB/SPATA22",
+      "mechanism": "Early Spermatogenesis / Meiosis",
+      "validation_basis": "human_lof",
+      "biology": "MEIOB and SPATA22 form a complex that binds single-stranded DNA to regulate meiotic recombination. KO of either gene causes infertility in both sexes due to meiotic arrest. Human loss-of-function MEIOB mutations confirmed in NOA patients across multiple ethnicities.",
+      "gate4": "Human LoF — confirmed MEIOB loss-of-function mutations identified in NOA patients via whole-exome sequencing across multiple independent cohorts (2017–2022).",
+      "gap": "No small molecules exist. The MEIOB OB-fold domain is structurally tractable and has analogues in RPA1 inhibitor programs in oncology — but no one has adapted these for contraception. Meiotic targets also require a long onset (weeks to affect spermatogenesis).",
+      "refs": [
+        { "label": "Luo et al. Nat Commun 2013", "url": "https://pubmed.ncbi.nlm.nih.gov/24240703/" },
+        { "label": "Gershoni et al. Hum Reprod 2019", "url": "https://pubmed.ncbi.nlm.nih.gov/30838384/" }
+      ]
+    },
+    {
+      "id": "OT-008",
+      "name": "QRICH2",
+      "mechanism": "Late Spermatogenesis",
+      "validation_basis": "human_lof",
+      "biology": "Transcription factor required for sperm flagella formation. Loss-of-function mutations cause MMAF (multiple morphological abnormalities of sperm flagella) in humans — a severe structural defect causing near-complete infertility.",
+      "gate4": "Human LoF — QRICH2 mutations identified in MMAF patients via whole-exome sequencing.",
+      "gap": "Transcription factors are traditionally considered undruggable. This entry is included deliberately as a pre-discovery / basic science target — the biology is compelling but the path to a small molecule is undefined. No chemical matter of any kind.",
+      "refs": [
+        { "label": "Dong et al. J Med Genet 2019", "url": "https://pubmed.ncbi.nlm.nih.gov/31118202/" }
+      ]
+    },
+    {
+      "id": "OT-009",
+      "name": "BRDT",
+      "mechanism": "Late Spermatogenesis / Epigenetic",
+      "validation_basis": "both",
+      "biology": "Bromodomain testis-specific protein — an epigenetic reader of acetylated histone H4 essential for chromatin remodeling during spermatogenesis. Male KO mice are 100% infertile with meiotic arrest and azoospermia. Human BRDT mutations confirmed in patients with spermatogenic failure, oligozoospermia, and azoospermia across multiple studies. The pan-BET inhibitor JQ1 caused fully reversible infertility in mice with no apparent toxicity, providing rare in vivo proof-of-concept.",
+      "gate4": "Both — BET bromodomain crystal structures extensively characterized (BRDT BD1 and BD2 structures solved); confirmed human BRDT loss-of-function mutations in spermatogenic failure patients. FHI360 risk score: 6/22 (highly favorable).",
+      "gap": "No BRDT-selective probe exists. JQ1 hits all BET bromodomains (BRD2, BRD3, BRD4, BRDT); BRD4 is an active oncology target, making pan-BET inhibition undesirable. A BRDT-selective scaffold with >100x selectivity over BRD4 is needed. Testis-specific expression (51.6x enriched) makes this highly compelling once selectivity is solved.",
+      "refs": [
+        { "label": "Matzuk et al. Cell 2012 (JQ1 proof-of-concept)", "url": "https://pubmed.ncbi.nlm.nih.gov/22901802/" },
+        { "label": "Aston et al. Hum Reprod 2010 (human mutations)", "url": "https://pubmed.ncbi.nlm.nih.gov/20663910/" }
+      ]
+    },
+    {
+      "id": "OT-010",
+      "name": "SLC26A8 (TAT1)",
+      "mechanism": "Sperm Function / Motility",
+      "validation_basis": "human_lof",
+      "biology": "Testis-specific anion transporter (Cl⁻/HCO₃⁻ exchanger) that cooperates with CFTR to regulate intracellular pH and bicarbonate concentration required for sperm capacitation. KO mice are 100% male infertile (no pregnancies over 2 months) with fertile females. Three distinct human mutations identified in 146 infertile men — spermatogenic failure type 3 and asthenozoospermia.",
+      "gate4": "Human LoF — three SLC26A8 mutations confirmed in infertile men with asthenozoospermia and spermatogenic failure across independent cohorts (Dirami et al. 2013). Strong multi-ethnic genetic validation.",
+      "gap": "No selective inhibitor campaign exists. SLC26 family has multiple isoforms requiring selectivity profiling. No crystal structure for the mammalian isoform. High human genetic confidence makes this a strong case for a first-in-class chemistry campaign.",
+      "refs": [
+        { "label": "Dirami et al. Hum Reprod 2013", "url": "https://pubmed.ncbi.nlm.nih.gov/23427227/" },
+        { "label": "Touré et al. Dev Biol 2007", "url": "https://pubmed.ncbi.nlm.nih.gov/17490636/" }
+      ]
+    },
+    {
+      "id": "OT-011",
+      "name": "SLC9C1 (sNHE)",
+      "mechanism": "Sperm Function / Motility",
+      "validation_basis": "pending",
+      "biology": "Sperm-specific Na⁺/H⁺ exchanger located in the flagellum principal piece. KO mice are 100% male infertile — sperm show little or no forward movement, fully rescued by exogenous cAMP. Physically complexes with sAC (ADCY10), which has an active MCI-funded program. Strategically, this is a second druggable node in the same pH/cAMP signaling axis as the sAC program.",
+      "gate4": "Gate 4 pending — no direct crystal structure of the mammalian SLC9C1, and no confirmed human loss-of-function mutations documented to date. Included on strategic grounds (sAC synergy) pending gate 4 evidence. Staff should monitor for emerging human genetics data.",
+      "gap": "No chemical probe. Gate 4 not yet fully met (no structure; no human LoF). The sAC program synergy and 100% KO infertility make this worth tracking closely — human genetics data, if it emerges, would make this a strong add. No group is currently running a chemistry campaign.",
+      "refs": [
+        { "label": "Wang et al. Nat Cell Biol 2003", "url": "https://pubmed.ncbi.nlm.nih.gov/12717445/" }
+      ]
+    }
+  ],
+
+  "_watchList_comment": "Watch list — not yet confirmed against all 4 gate criteria. Pending staff review.",
+  "watchList": [
+    { "name": "ANT4",          "note": "No human LoF, no direct crystal structure for sperm isoform; mouse KO data only" },
+    { "name": "CALR3",         "note": "No human genetics, no structure for sperm-specific isoform; incomplete penetrance (~98%)" },
+    { "name": "FAM209",        "note": "Mouse only, no structure" },
+    { "name": "CFAP61/CFAP65", "note": "Human MMAF data exists but ciliary expression concern (not sperm-exclusive) needs assessment" },
+    { "name": "CDK2",          "note": "Fails gate 2 — CDK2 is a broad cell cycle kinase with no testis-restricted isoform; 100% infertile KO (both sexes) but systemic expression disqualifies" },
+    { "name": "LDHC",          "note": "Fails gate 1 — incomplete penetrance (75–100% infertile, strain-dependent); similar profile to GAPDHS but weaker genetics; monitor for human data" }
+  ]
+}

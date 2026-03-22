@@ -1,0 +1,685 @@
+[
+    {
+        "id":  0,
+        "program":  "Pharmajor",
+        "product":  "CONSILIUM",
+        "type":  "Product",
+        "source":  "MCI-funded",
+        "stage":  "Discovery",
+        "mechanism":  "Sperm Function in Female",
+        "target":  "ADRA1A (alpha-1A adrenergic receptor)",
+        "modality":  "small molecule",
+        "mci_funding":  0.4,
+        "status":  "Active",
+        "pi":  "AGATHON-MERIAU, Veronique",
+        "institution":  "Pharmajor International",
+        "summary":  "",
+        "notes":  "Grants: 2025-101",
+        "references":  [
+
+                       ]
+    },
+    {
+        "id":  1,
+        "program":  "CatSper",
+        "product":  "TBD",
+        "type":  "Target",
+        "source":  "MCI-funded",
+        "stage":  "Discovery",
+        "mechanism":  "Sperm Function in Female",
+        "target":  "CatSper",
+        "modality":  "small molecule inhibitor",
+        "mci_funding":  0.12,
+        "status":  "Active",
+        "pi":  "Xiaofang Huang",
+        "institution":  "Yale University",
+        "summary":  "Sperm-specific Ca2+ channel essential for hyperactivated motility and fertilization.",
+        "notes":  "Grants: 2023-A02",
+        "references":  [
+                           {
+                               "title":  "Discovery and Characterization of Multiple Classes of Human CatSper Blockers (PubMed)",
+                               "url":  "https://pubmed.ncbi.nlm.nih.gov/36002337/"
+                           }
+                       ]
+    },
+    {
+        "id":  2,
+        "program":  "DEFB128",
+        "product":  "TBD",
+        "type":  "Target",
+        "source":  "MCI-funded",
+        "stage":  "Discovery",
+        "mechanism":  "Sperm Maturation / Spermiogenesis",
+        "target":  "DEFB128",
+        "modality":  "small molecule inhibitor",
+        "mci_funding":  0.07,
+        "status":  "Active",
+        "pi":  "Laura Hertel",
+        "institution":  "Nuapoch, Inc",
+        "summary":  "Beta-defensin protein involved in sperm maturation in epididymis.",
+        "notes":  "Grants: 2025-202",
+        "references":  [
+
+                       ]
+    },
+    {
+        "id":  3,
+        "program":  "DPY19L2",
+        "product":  "TBD",
+        "type":  "Target",
+        "source":  "MCI-funded",
+        "stage":  "Discovery",
+        "mechanism":  "Sperm Function in Female",
+        "target":  "DPY19L2",
+        "modality":  "small molecule inhibitor",
+        "mci_funding":  0.2,
+        "status":  "Active",
+        "pi":  "Ethan Goddard-Borger",
+        "institution":  "Walter and Eliza Hall Institute of Medical Research",
+        "summary":  "Transmembrane protein required for sperm head shaping and acrosome formation.",
+        "notes":  "Grants: 2024-301",
+        "references":  [
+                           {
+                               "title":  "DPY19L2 gene mutations are a major cause of globozoospermia (PubMed)",
+                               "url":  "https://pubmed.ncbi.nlm.nih.gov/23512994/"
+                           }
+                       ]
+    },
+    {
+        "id":  4,
+        "program":  "HIPK4",
+        "product":  "TBD",
+        "type":  "Target",
+        "source":  "MCI-funded",
+        "stage":  "Discovery",
+        "mechanism":  "Sperm Maturation / Spermiogenesis",
+        "target":  "HIPK4",
+        "modality":  "small molecule inhibitor/degrader",
+        "mci_funding":  0.65,
+        "status":  "Active",
+        "pi":  "Riley Togashi, Chen, James",
+        "institution":  "Stanford University, Stanford University School of Medicine",
+        "summary":  "Kinase enriched in late spermatids and implicated in spermiogenesis.",
+        "notes":  "Grants: 2025-102, 2025-201, 2023-A01",
+        "references":  [
+                           {
+                               "title":  "HIPK4 is essential for murine spermiogenesis (PubMed)",
+                               "url":  "https://pubmed.ncbi.nlm.nih.gov/32163033/"
+                           }
+                       ]
+    },
+    {
+        "id":  5,
+        "program":  "NKA/ATP1A4",
+        "product":  "TBD",
+        "type":  "Target",
+        "source":  "MCI-funded",
+        "stage":  "Discovery",
+        "mechanism":  "Sperm Function in Female",
+        "target":  "NKA/ATP1A4",
+        "modality":  "small molecule inhibitor",
+        "mci_funding":  0.14,
+        "status":  "Active",
+        "pi":  "Aaron Crapster",
+        "institution":  "Anther",
+        "summary":  "Sperm-specific Na+/K+-ATPase alpha4 subunit critical for sperm motility.",
+        "notes":  "Grants: 2025-203",
+        "references":  [
+                           {
+                               "title":  "The Na+ and K+ transport system of sperm (ATP1A4) is essential for male fertility and an attractive target for male contraception (PubMed)",
+                               "url":  "https://pubmed.ncbi.nlm.nih.gov/32588885/"
+                           }
+                       ]
+    },
+    {
+        "id":  6,
+        "program":  "P2X1",
+        "product":  "TBD",
+        "type":  "Target",
+        "source":  "MCI-funded",
+        "stage":  "Discovery",
+        "mechanism":  "Sperm Function in Female",
+        "target":  "P2X1",
+        "modality":  "small molecule inhibitor",
+        "mci_funding":  0.12,
+        "status":  "Active",
+        "pi":  "Felix Bennetts",
+        "institution":  "Monash University",
+        "summary":  "ATP-gated ion channel implicated in calcium signaling and sperm function.",
+        "notes":  "Grants: 2024-A01",
+        "references":  [
+                           {
+                               "title":  "Male contraception via simultaneous knockout of alpha1A-adrenoceptors and P2X1-purinoceptors in mice (PubMed)",
+                               "url":  "https://pubmed.ncbi.nlm.nih.gov/24297884/"
+                           }
+                       ]
+    },
+    {
+        "id":  7,
+        "program":  "SLO3",
+        "product":  "TBD",
+        "type":  "Target",
+        "source":  "MCI-funded",
+        "stage":  "Discovery",
+        "mechanism":  "Sperm Function in Female",
+        "target":  "SLO3",
+        "modality":  "small molecule inhibitor",
+        "mci_funding":  0.8,
+        "status":  "Active",
+        "pi":  "Gunda Georg, Santi Grau Perez, Celia",
+        "institution":  "University of Minnesota, Washington University in St.Louis",
+        "summary":  "Sperm-specific potassium channel required for hyperpolarization and fertilization.",
+        "notes":  "Grants: 2024-101, 2025-104",
+        "references":  [
+                           {
+                               "title":  "A selective inhibitor of the sperm-specific potassium channel SLO3 impairs human sperm function (PubMed)",
+                               "url":  "https://pubmed.ncbi.nlm.nih.gov/36649421/"
+                           }
+                       ]
+    },
+    {
+        "id":  8,
+        "program":  "TSSKs",
+        "product":  "TBD",
+        "type":  "Target",
+        "source":  "MCI-funded",
+        "stage":  "Discovery",
+        "mechanism":  "Sperm Maturation / Spermiogenesis",
+        "target":  "TSSKs",
+        "modality":  "small molecule inhibitor/degrader",
+        "mci_funding":  0.55,
+        "status":  "Active",
+        "pi":  "Gunda Georg, Lokesh Saini",
+        "institution":  "University of Massachusetts Amherst, University of Minnesota",
+        "summary":  "Testis-specific serine/threonine kinases involved in spermiogenesis.",
+        "notes":  "Grants: 2023-102, 2024-B02, 2025-B01",
+        "references":  [
+                           {
+                               "title":  "Identification of TSSK1 and TSSK2 as Novel Targets for Male Contraception (PubMed)",
+                               "url":  "https://pubmed.ncbi.nlm.nih.gov/40305308/"
+                           }
+                       ]
+    },
+    {
+        "id":  9,
+        "program":  "Triptonide",
+        "product":  "TBD",
+        "type":  "Lead Compound",
+        "source":  "MCI-funded",
+        "stage":  "Discovery",
+        "mechanism":  "Sperm Maturation / Spermiogenesis",
+        "target":  "Triptonide",
+        "modality":  "small molecule",
+        "mci_funding":  0.45,
+        "status":  "Active",
+        "pi":  "Wei Yan, Gunda Georg, Frances \"Frankie\" Bashore",
+        "institution":  "University of Minnesota, University of North Carolina - Chapel Hill",
+        "summary":  "Natural product lead with reversible infertility observed in mice.",
+        "notes":  "Grants: 2024-501, 2024-503",
+        "references":  [
+                           {
+                               "title":  "Triptonide is a reversible non-hormonal male contraceptive agent in mice and non-human primates (PubMed)",
+                               "url":  "https://pubmed.ncbi.nlm.nih.gov/33623031/"
+                           }
+                       ]
+    },
+    {
+        "id":  10,
+        "program":  "sAC",
+        "product":  "TBD",
+        "type":  "Target",
+        "source":  "MCI-funded",
+        "stage":  "Preclinical",
+        "mechanism":  "Sperm Function in Female",
+        "target":  "sAC",
+        "modality":  "small molecule inhibitor",
+        "mci_funding":  1.2,
+        "status":  "Active",
+        "pi":  "Greg Kopf, Kopf, Gregory",
+        "institution":  "Sacyl Pharmaceuticals, Buck Institute for Research on Aging",
+        "summary":  "sAC inhibition can produce rapid, reversible infertility in preclinical studies.",
+        "notes":  "Grants: 2023-104, 2024-102, 2025-103",
+        "references":  [
+                           {
+                               "title":  "Overview in Drug Discovery News",
+                               "url":  "https://www.drugdiscoverynews.com/male-contraception-could-become-the-norm-16684"
+                           }
+                       ]
+    },
+    {
+        "id":  11,
+        "program":  "NES/T",
+        "product":  "NES/T",
+        "type":  "Product",
+        "source":  "MCI-funded",
+        "stage":  "3. Phase IIb",
+        "mechanism":  "Hormonal",
+        "target":  "nan",
+        "modality":  "Gel",
+        "mci_funding":  null,
+        "status":  "Active",
+        "pi":  "Diana Blithe",
+        "institution":  "Contraline Inc (licensed from Population Council/NIH)",
+        "summary":  "Hormonal transdermal gel combining Nestorone and testosterone.",
+        "notes":  "nan",
+        "references":  [
+                           {
+                               "title":  "Population Council NES/T page",
+                               "url":  "https://popcouncil.org/project/nestorone-testosterone-transdermal-gel-for-male-contraception/"
+                           },
+                           {
+                               "title":  "A new combination of testosterone and nestorone transdermal gels for male hormonal contraception (PubMed)",
+                               "url":  "https://pubmed.ncbi.nlm.nih.gov/22791756/"
+                           }
+                       ]
+    },
+    {
+        "id":  12,
+        "program":  "Levin-Buck Lab",
+        "product":  "TBD",
+        "type":  "Target",
+        "source":  "MCI-funded",
+        "stage":  "Preclinical",
+        "mechanism":  "Sperm Function in Female",
+        "target":  "sAC",
+        "modality":  "small molecule inhibitor",
+        "mci_funding":  null,
+        "status":  "Active",
+        "pi":  "Jochen Buck and Lonny Levin",
+        "institution":  "Weill Cornell Medical College",
+        "summary":  "",
+        "notes":  "nan",
+        "references":  [
+
+                       ]
+    },
+    {
+        "id":  13,
+        "program":  "YourChoice",
+        "product":  "YCT-529",
+        "type":  "Product",
+        "source":  "MCI-funded",
+        "stage":  "4. Phase I",
+        "mechanism":  "Spermatogenesis Suppression",
+        "target":  "RARa",
+        "modality":  "Pill",
+        "mci_funding":  1.99,
+        "status":  "Active",
+        "pi":  "Gunda Georg, Ph.D.",
+        "institution":  "YourChoice Therapeutics, University of Minnesota",
+        "summary":  "Oral RARa antagonist currently in clinical development.",
+        "notes":  "Grants: 2019-102, 2021-501, 2024-502 CPRI: 2019-CPRI-01, 2021-CPRI-01",
+        "references":  [
+                           {
+                               "title":  "YCT-529 development",
+                               "url":  "https://www.nature.com/articles/s43856-025-00752-7"
+                           },
+                           {
+                               "title":  "Targeting the retinoid signaling pathway with YCT-529 for effective and reversible oral contraception in mice and primates (PubMed)",
+                               "url":  "https://pubmed.ncbi.nlm.nih.gov/40082579/"
+                           },
+                           {
+                               "title":  "From Discovery to Clinical Trial: YCT-529, an Oral NonHormonal Male Contraceptive Targeting the Retinoic Acid Receptor Alpha (PubMed)",
+                               "url":  "https://pubmed.ncbi.nlm.nih.gov/41524264/"
+                           }
+                       ]
+    },
+    {
+        "id":  14,
+        "program":  "ADAM",
+        "product":  "ADAM",
+        "type":  "Product",
+        "source":  "MCI-funded",
+        "stage":  "5. Phase I",
+        "mechanism":  "Physical Barrier",
+        "target":  "nan",
+        "modality":  "Gel injection",
+        "mci_funding":  3.36,
+        "status":  "Active",
+        "pi":  "Kevin Eisenfrats",
+        "institution":  "Contraline Inc",
+        "summary":  "Injectable hydrogel placed in the vas deferens as a physical barrier.",
+        "notes":  "Grants: 2018-501, 2019-103, 2020-101, 2020-CPRI-01 Agility: 2019-101, 2021-103",
+        "references":  [
+                           {
+                               "title":  "AUA 2025 ADAM presentation",
+                               "url":  "https://www.auanet.org/about-us/media-center/press-center/studies-show-breakthroughs-in-male-contraception-including-first-male-contraceptive-hydrogel/"
+                           }
+                       ]
+    },
+    {
+        "id":  15,
+        "program":  "Eppin Pharma",
+        "product":  "EP055",
+        "type":  "Product",
+        "source":  "MCI-funded",
+        "stage":  "6. Preclinical",
+        "mechanism":  "Sperm Function in Female",
+        "target":  "EPPIN",
+        "modality":  "small molecule inhibitor",
+        "mci_funding":  0.35,
+        "status":  "Active",
+        "pi":  "Michael O\u0027Rand",
+        "institution":  "University of North Carolina at Chapel Hill",
+        "summary":  "",
+        "notes":  "Grants: 2017-101, 2018-103",
+        "references":  [
+                           {
+                               "title":  "Inhibition of sperm motility in male macaques with EP055, a potential non-hormonal male contraceptive (PubMed)",
+                               "url":  "https://pubmed.ncbi.nlm.nih.gov/29672554/"
+                           },
+                           {
+                               "title":  "Interactions of the male contraceptive target EPPIN with semenogelin-1 and small organic ligands (PubMed)",
+                               "url":  "https://pubmed.ncbi.nlm.nih.gov/37658081/"
+                           }
+                       ]
+    },
+    {
+        "id":  16,
+        "program":  "NLS-133",
+        "product":  "NLS-133",
+        "type":  "Product",
+        "source":  "Commercial",
+        "stage":  "Phase II",
+        "mechanism":  "Physical Barrier",
+        "target":  "nan",
+        "modality":  "Gel injection",
+        "mci_funding":  null,
+        "status":  "Active",
+        "pi":  "Elaine Lissner",
+        "institution":  "NEXT Life Sciences",
+        "summary":  "",
+        "notes":  "Commercial",
+        "references":  [
+
+                       ]
+    },
+    {
+        "id":  17,
+        "program":  "Plan A",
+        "product":  "Plan A",
+        "type":  "Product",
+        "source":  "MCI-funded",
+        "stage":  "6. Preclinical",
+        "mechanism":  "Physical Barrier",
+        "target":  "nan",
+        "modality":  "Gel injection",
+        "mci_funding":  0.4,
+        "status":  "Active",
+        "pi":  "Elaine Lissner",
+        "institution":  "NEXT Life Sciences",
+        "summary":  "Longer-duration hydrogel barrier program formerly associated with Vasalgel.",
+        "notes":  "Grants: 2024-104",
+        "references":  [
+                           {
+                               "title":  "Plan A completion announcement",
+                               "url":  "https://www.parsemus.org/2025/01/study-highlights-growing-demand-for-male-contraceptives/"
+                           }
+                       ]
+    },
+    {
+        "id":  18,
+        "program":  "Sacyl",
+        "product":  "TBD",
+        "type":  "Product",
+        "source":  "MCI-funded",
+        "stage":  "2. Preclinical",
+        "mechanism":  "Sperm Function in Female",
+        "target":  "sAC",
+        "modality":  "small molecule inhibitor",
+        "mci_funding":  0.5,
+        "status":  "Active",
+        "pi":  "Greg Kopf",
+        "institution":  "Sacyl Pharmaceuticals, Weill Cornell Medicine",
+        "summary":  "On-demand sAC inhibitor program intended for rapid reversible contraception.",
+        "notes":  "Grants: 2024-103",
+        "references":  [
+                           {
+                               "title":  "On-demand contraception via sAC inhibition",
+                               "url":  "https://www.nature.com/articles/s41467-023-36119-6"
+                           }
+                       ]
+    },
+    {
+        "id":  19,
+        "program":  "Anther",
+        "product":  "TBD",
+        "type":  "Target",
+        "source":  "MCI-funded",
+        "stage":  "Discovery",
+        "mechanism":  "Sperm Function in Female",
+        "target":  "NKA/ATP1A4",
+        "modality":  "small molecule inhibitor",
+        "mci_funding":  null,
+        "status":  "Active",
+        "pi":  "Aaron Crapster",
+        "institution":  "Anther Inc.",
+        "summary":  "",
+        "notes":  "nan",
+        "references":  [
+
+                       ]
+    },
+    {
+        "id":  20,
+        "program":  "Nuapoch",
+        "product":  "TBD",
+        "type":  "Target",
+        "source":  "MCI-funded",
+        "stage":  "Discovery",
+        "mechanism":  "Sperm Maturation / Spermiogenesis",
+        "target":  "DEFB128",
+        "modality":  "small molecule",
+        "mci_funding":  null,
+        "status":  "Active",
+        "pi":  "Laura Hertel",
+        "institution":  "Nuapoch Inc.",
+        "summary":  "Beta-defensin protein involved in epididymal sperm maturation.",
+        "notes":  "nan",
+        "references":  [
+
+                       ]
+    },
+    {
+        "id":  21,
+        "program":  "John Howl",
+        "product":  "STOPSPERM",
+        "type":  "Product",
+        "source":  "MCI-funded",
+        "stage":  "Preclinical",
+        "mechanism":  "Sperm Function in Female",
+        "target":  "PP1",
+        "modality":  "Bioportides",
+        "mci_funding":  null,
+        "status":  "Active",
+        "pi":  "John Howl",
+        "institution":  "Birmingham City University",
+        "summary":  "",
+        "notes":  "nan",
+        "references":  [
+
+                       ]
+    },
+    {
+        "id":  22,
+        "program":  "Pharmajor",
+        "product":  "CONSILIUM",
+        "type":  "Product",
+        "source":  "Commercial",
+        "stage":  "Pre-Commercial",
+        "mechanism":  "Sperm Function in Female",
+        "target":  "ADRA1A (alpha-1A adrenergic receptor)",
+        "modality":  "small molecule (modified-release silodosin)",
+        "mci_funding":  null,
+        "status":  "Active",
+        "pi":  "nan",
+        "institution":  "Pharmajor International",
+        "summary":  "Once-daily silodosin formulation being positioned as a non-hormonal male contraceptive approach.",
+        "notes":  "Commercial",
+        "references":  [
+                           {
+                               "title":  "Modified-release silodosin compositions and use thereof in methods for male contraception (patent)",
+                               "url":  "https://patents.google.com/patent/US20240180871A1/en"
+                           },
+                           {
+                               "title":  "Efficacy of daily silodosin 8 mg as a potential reversible male contraceptive (PubMed)",
+                               "url":  "https://pubmed.ncbi.nlm.nih.gov/41269482/"
+                           }
+                       ]
+    },
+    {
+        "id":  23,
+        "program":  "Cobalt",
+        "product":  "TBD",
+        "type":  "Product",
+        "source":  "Commercial",
+        "stage":  "Preclinical",
+        "mechanism":  "Spermatogenesis Suppression",
+        "target":  "Thermal (testicular heating/elevation)",
+        "modality":  "Thermal / Wearable",
+        "mci_funding":  null,
+        "status":  "Active",
+        "pi":  "nan",
+        "institution":  "Cobalt Contraception (France)",
+        "summary":  "Thermal contraceptive wearable program.",
+        "notes":  "Commercial",
+        "references":  [
+                           {
+                               "title":  "Cobalt Contraception official website",
+                               "url":  "https://cobalt-contraception.com/"
+                           },
+                           {
+                               "title":  "The potential of mild testicular heating as a safe, effective and reversible contraceptive method for men (PubMed)",
+                               "url":  "https://pubmed.ncbi.nlm.nih.gov/7995654/"
+                           }
+                       ]
+    },
+    {
+        "id":  24,
+        "program":  "Entrelac",
+        "product":  "Andro-Switch",
+        "type":  "Product",
+        "source":  "MCI-funded",
+        "stage":  "Phase I",
+        "mechanism":  "Spermatogenesis Suppression",
+        "target":  "Thermal (testicular heating/elevation)",
+        "modality":  "Thermal / Wearable",
+        "mci_funding":  0.3,
+        "status":  "Active",
+        "pi":  "Antoine Kolodziej",
+        "institution":  "Entrelac.coop (France)",
+        "summary":  "Thermal contraception ring undergoing certification and clinical work.",
+        "notes":  "Grants: 2023-101",
+        "references":  [
+                           {
+                               "title":  "Entrelac.coop website",
+                               "url":  "https://entrelac.coop/en/"
+                           },
+                           {
+                               "title":  "Thoreme / Andro-Switch information page",
+                               "url":  "https://thoreme.com/en/anneau-andro-switch/"
+                           },
+                           {
+                               "title":  "Testicular thermoregulation with respect to spermatogenesis and contraception (PubMed)",
+                               "url":  "https://pubmed.ncbi.nlm.nih.gov/34420611/"
+                           }
+                       ]
+    },
+    {
+        "id":  25,
+        "program":  "Jemaya",
+        "product":  "SpermaPause",
+        "type":  "Product",
+        "source":  "Commercial",
+        "stage":  "Preclinical",
+        "mechanism":  "Spermatogenesis Suppression",
+        "target":  "Thermal (testicular heating/elevation)",
+        "modality":  "Thermal / Wearable",
+        "mci_funding":  null,
+        "status":  "Active",
+        "pi":  "nan",
+        "institution":  "Jemaya Innovations",
+        "summary":  "Heated underwear for thermal suppression of spermatogenesis.",
+        "notes":  "Commercial",
+        "references":  [
+                           {
+                               "title":  "Jemaya Innovations official website",
+                               "url":  "https://www.jemaya-innovations.com/"
+                           },
+                           {
+                               "title":  "Testicular thermoregulation with respect to spermatogenesis and contraception (PubMed)",
+                               "url":  "https://pubmed.ncbi.nlm.nih.gov/34420611/"
+                           }
+                       ]
+    },
+    {
+        "id":  26,
+        "program":  "L\u0027Hernault Lab",
+        "product":  "TBD",
+        "type":  "Target",
+        "source":  "MCI-funded",
+        "stage":  "Discovery",
+        "mechanism":  "Sperm Function in Female",
+        "target":  "SPE-8",
+        "modality":  "small molecule inhibitor",
+        "mci_funding":  null,
+        "status":  "Active",
+        "pi":  "Steven L\u0027Hernault",
+        "institution":  "Emory University",
+        "summary":  "",
+        "notes":  "nan",
+        "references":  [
+
+                       ]
+    },
+    {
+        "id":  27,
+        "program":  "STK33",
+        "product":  "CDD-2807",
+        "type":  "Target",
+        "source":  "MCI-funded",
+        "stage":  "Preclinical",
+        "mechanism":  "Sperm Function in Female",
+        "target":  "STK33",
+        "modality":  "small molecule inhibitor",
+        "mci_funding":  null,
+        "status":  "Active",
+        "pi":  "Martin Matzuk",
+        "institution":  "Baylor College of Medicine",
+        "summary":  "Kinase inhibitor program for reversible contraception via sperm motility disruption.",
+        "notes":  "nan",
+        "references":  [
+                           {
+                               "title":  "Reversible contraception by STK33 inhibition",
+                               "url":  "https://www.science.org/doi/10.1126/science.adl2688"
+                           },
+                           {
+                               "title":  "Reversible male contraception by targeted inhibition of serine/threonine kinase 33 (PubMed)",
+                               "url":  "https://pubmed.ncbi.nlm.nih.gov/38781365/"
+                           }
+                       ]
+    },
+    {
+        "id":  28,
+        "program":  "SMRT/HDAC",
+        "product":  "TBD",
+        "type":  "Target",
+        "source":  "MCI-funded",
+        "stage":  "Preclinical",
+        "mechanism":  "Spermatogenesis Suppression",
+        "target":  "SMRT/HDAC",
+        "modality":  "small molecule inhibitor",
+        "mci_funding":  null,
+        "status":  "Active",
+        "pi":  "Ronald Evans",
+        "institution":  "Salk Institute",
+        "summary":  "Preclinical suppression strategy via HDAC/nuclear receptor corepressor biology.",
+        "notes":  "nan",
+        "references":  [
+                           {
+                               "title":  "Nuclear receptor corepressors",
+                               "url":  "https://www.pnas.org/doi/10.1073/pnas.2320129121"
+                           }
+                       ]
+    }
+]
